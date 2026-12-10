@@ -69,11 +69,11 @@ def validar(proyecto: Proyecto) -> list[str]:
         if a.reduccion_max > a.duracion:
             errores.append(f"{a.id}: reduccion_max mayor que la duración")
 
-        #try:
-        #    grafo = {a.id: {p for p in a.precedentes if p in ids} for a in proyecto.actividades}
-        #    TopologicalSorter(grafo).prepare()
-        #except CycleError as e:
-        #    errores.append(f"Ciclo en las precedencias: {e.args[1]}")
+        try:
+            grafo = {a.id: {p for p in a.precedentes if p in ids} for a in proyecto.actividades}
+            TopologicalSorter(grafo).prepare()
+        except CycleError as e:
+            errores.append(f"Ciclo en las precedencias: {e.args[1]}")
 
     ab = proyecto.abastecimiento
     if ab:
