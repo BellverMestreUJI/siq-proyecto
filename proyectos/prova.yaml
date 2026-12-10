@@ -1,0 +1,57 @@
+nombre: prova
+unidad_tiempo: horas
+moneda: €
+actividades:
+- id: A
+  nombre: Comprar la fusta
+  precedentes: []
+  duracion: 1
+  reduccion_max: 0
+  coste: 0
+  coste_reduccion: 0
+  recurso: 0
+- id: C
+  nombre: Comprar la pintura
+  precedentes: []
+  duracion: 1
+  reduccion_max: 0
+  coste: 0
+  coste_reduccion: 0
+  recurso: 0
+- id: B
+  nombre: Tallar la fusta
+  precedentes:
+  - A
+  duracion: 2
+  reduccion_max: 0
+  coste: 0
+  coste_reduccion: 0
+  recurso: 0
+- id: D
+  nombre: Mesclar la pintura
+  precedentes:
+  - C
+  duracion: 1
+  reduccion_max: 0
+  coste: 0
+  coste_reduccion: 0
+  recurso: 0
+- id: E
+  nombre: Construir el marc
+  precedentes:
+  - B
+  duracion: 4
+  reduccion_max: 0
+  coste: 0
+  coste_reduccion: 0
+  recurso: 0
+- id: F
+  nombre: Pintar el marc
+  precedentes:
+  - D
+  - E
+  duracion: 2
+  reduccion_max: 0
+  coste: 0
+  coste_reduccion: 0
+  recurso: 0
